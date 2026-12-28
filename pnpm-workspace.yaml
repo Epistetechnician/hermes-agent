@@ -33,8 +33,10 @@ minimumReleaseAge: 20160
 # minimumReleaseAgeExcludePrune stays off: it would run on every install and rewrite this tracked
 # file on users' machines.
 minimumReleaseAgeExclude:
-  - electron@44.10.2  # CVE-2026-111497 (Node2Shell, CISA KEV): 44.9.3 bundles vulnerable Node 24.22.0; 44.10.2 bundles 24.22.2
-  - pele@1.13.0  # the desktop diagram swap was parity-checked on it (math labels need 1.8.0+)
+  - electron@44.10.2 # CVE-2026-111497 (Node2Shell, CISA KEV): 44.9.3 bundles vulnerable Node 24.22.0; 44.10.2 bundles 24.22.2
+  - pele@1.13.0 # the desktop diagram swap was parity-checked on it (math labels need 1.8.0+)
+  # Renovate security update: postcss-selector-parser@7.1.8
+  - postcss-selector-parser@7.1.8
 
 overrides:
   '@electron/osx-sign>isbinaryfile': 5.0.7
@@ -50,7 +52,7 @@ overrides:
   undici@^6: 6.29.1
   undici@^7: 7.30.1
   postcss: 8.5.29
-  postcss-selector-parser: 7.1.6
+  postcss-selector-parser: 7.1.8
   tar: 7.5.22
   source-map-js: 1.2.2
   yaml: 2.9.1
